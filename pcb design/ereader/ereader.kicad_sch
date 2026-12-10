@@ -5981,7 +5981,7 @@
 		)
 		(uuid "2926a37f-e9de-4a5b-8757-952d1dce0f9f")
 	)
-	(text "0.5"
+	(text "1"
 		(exclude_from_sim no)
 		(at 392.938 280.416 0)
 		(effects
@@ -6015,7 +6015,7 @@
 		)
 		(uuid "5c3e0123-ebd8-40c3-98ea-12dd300db9c6")
 	)
-	(text "09/12/2026"
+	(text "10/12/2026"
 		(exclude_from_sim no)
 		(at 335.788 280.416 0)
 		(effects
