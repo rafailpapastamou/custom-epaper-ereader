@@ -1020,6 +1020,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
@@ -5902,6 +6025,18 @@
 		(uuid "9330d648-fa0e-4201-bb95-0d25568f90c5")
 	)
 	(rectangle
+		(start 186.69 139.7)
+		(end 250.19 187.198)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9f105686-d968-4191-9ee8-936fd0d082bc")
+	)
+	(rectangle
 		(start 186.69 81.534)
 		(end 271.78 135.89)
 		(stroke
@@ -6107,6 +6242,16 @@
 			)
 		)
 		(uuid "bfa6c417-53aa-4138-82db-cdb6944b7a0f")
+	)
+	(text "Test Points"
+		(exclude_from_sim no)
+		(at 197.358 143.51 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+		)
+		(uuid "c1477690-9e5b-4305-8941-1c8994c95d2c")
 	)
 	(text "Battery Charger"
 		(exclude_from_sim no)
@@ -6397,10 +6542,6 @@
 		(uuid "724d1865-e921-40e5-bc71-9d80fadbb3b8")
 	)
 	(no_connect
-		(at 387.35 46.99)
-		(uuid "987e72fe-b814-4cb3-8474-dc36ee11b9f2")
-	)
-	(no_connect
 		(at 387.35 64.77)
 		(uuid "a6db38cf-b8b8-4243-83b2-f8bebe6a4ca0")
 	)
@@ -6429,10 +6570,6 @@
 		(uuid "ca7f164c-fd37-4ef0-b1a7-dc94ca78d26e")
 	)
 	(no_connect
-		(at 387.35 49.53)
-		(uuid "d7099495-1941-44c8-a9d2-0edea64866ed")
-	)
-	(no_connect
 		(at 157.48 41.91)
 		(uuid "d9ac7c0d-f7b2-4e66-8788-246306b59fc5")
 	)
@@ -6457,6 +6594,16 @@
 			(type default)
 		)
 		(uuid "02118e0a-e2d2-45da-95f1-8528fa9846db")
+	)
+	(wire
+		(pts
+			(xy 387.35 49.53) (xy 392.43 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "022cae2d-a2b7-46e9-af4f-7a3fb9aa0ece")
 	)
 	(wire
 		(pts
@@ -6497,6 +6644,16 @@
 			(type default)
 		)
 		(uuid "0b0bb69d-5e4e-431a-b12e-912b9c8dd03a")
+	)
+	(wire
+		(pts
+			(xy 240.03 163.83) (xy 240.03 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0be57512-f236-4f99-a751-18ce2829e98a")
 	)
 	(wire
 		(pts
@@ -6617,6 +6774,16 @@
 			(type default)
 		)
 		(uuid "15d0af27-7f63-4c6f-9436-81322ad6c916")
+	)
+	(wire
+		(pts
+			(xy 236.22 153.67) (xy 240.03 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15d8004e-8720-4db9-ac1b-5990475a4a55")
 	)
 	(wire
 		(pts
@@ -6827,6 +6994,16 @@
 			(type default)
 		)
 		(uuid "2756c51a-b708-4f2d-8622-57d1f2f02207")
+	)
+	(wire
+		(pts
+			(xy 217.17 163.83) (xy 220.98 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "278fd249-e5ae-4872-86a9-d56d0aef4eb5")
 	)
 	(wire
 		(pts
@@ -7100,6 +7277,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 153.67) (xy 200.66 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43b8d1e2-016a-4123-870a-f33711eeac79")
+	)
+	(wire
+		(pts
 			(xy 87.63 60.96) (xy 96.52 60.96)
 		)
 		(stroke
@@ -7117,6 +7304,26 @@
 			(type default)
 		)
 		(uuid "459a3a25-5e41-4f3f-95d0-41db38ec8dae")
+	)
+	(wire
+		(pts
+			(xy 240.03 153.67) (xy 240.03 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "460ea149-16cb-4d07-8ea9-90d271f9e32b")
+	)
+	(wire
+		(pts
+			(xy 220.98 153.67) (xy 220.98 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46571e7f-726b-4a76-a08b-012749cc12aa")
 	)
 	(wire
 		(pts
@@ -7157,6 +7364,16 @@
 			(type default)
 		)
 		(uuid "49d876f1-1ceb-4c44-b717-a0f81a094781")
+	)
+	(wire
+		(pts
+			(xy 200.66 163.83) (xy 200.66 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ab93cad-d2bb-4f88-bbe3-1b381937566d")
 	)
 	(wire
 		(pts
@@ -7277,6 +7494,16 @@
 			(type default)
 		)
 		(uuid "56bff8c2-ecbc-4170-b976-827783c65559")
+	)
+	(wire
+		(pts
+			(xy 217.17 153.67) (xy 220.98 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "584983dc-8ef4-41bd-b2f4-17eb0c918846")
 	)
 	(wire
 		(pts
@@ -7440,6 +7667,26 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 173.99) (xy 200.66 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ee70661-d179-4749-8c90-ec49c6ed9e36")
+	)
+	(wire
+		(pts
+			(xy 400.05 40.64) (xy 397.51 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f28771e-6e90-45c9-84ae-4e106d4c3290")
+	)
+	(wire
+		(pts
 			(xy 140.97 34.29) (xy 140.97 39.37)
 		)
 		(stroke
@@ -7570,6 +7817,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 184.15) (xy 200.66 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80d8cdd8-6056-4c72-89ec-1bdddbf9c246")
+	)
+	(wire
+		(pts
 			(xy 24.13 67.31) (xy 31.75 67.31)
 		)
 		(stroke
@@ -7627,6 +7884,16 @@
 			(type default)
 		)
 		(uuid "8d1ce875-317e-4f95-b154-f176054b63a8")
+	)
+	(wire
+		(pts
+			(xy 196.85 173.99) (xy 200.66 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e306cec-c6d7-4fda-a67d-f9ff75a5cc5b")
 	)
 	(wire
 		(pts
@@ -7740,6 +8007,16 @@
 	)
 	(wire
 		(pts
+			(xy 387.35 46.99) (xy 392.43 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4f1373-4d14-4587-8af2-de286dd4bf44")
+	)
+	(wire
+		(pts
 			(xy 134.62 182.88) (xy 142.24 182.88)
 		)
 		(stroke
@@ -7767,6 +8044,16 @@
 			(type default)
 		)
 		(uuid "9d048e8c-10bb-47ed-8359-ccc3077a571e")
+	)
+	(wire
+		(pts
+			(xy 220.98 173.99) (xy 220.98 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0ec6137-8478-41f6-862e-52701d549d71")
 	)
 	(wire
 		(pts
@@ -7850,6 +8137,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 153.67) (xy 200.66 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac13d126-3779-4445-a5b8-60dccfd250aa")
+	)
+	(wire
+		(pts
 			(xy 157.48 44.45) (xy 144.78 44.45)
 		)
 		(stroke
@@ -7897,6 +8194,16 @@
 			(type default)
 		)
 		(uuid "b383dd5a-a6ef-474e-8cc3-4b42db2be50b")
+	)
+	(wire
+		(pts
+			(xy 196.85 184.15) (xy 200.66 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b39acd49-4e8d-4650-ab57-874e2fbbe4a3")
 	)
 	(wire
 		(pts
@@ -8290,6 +8597,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 173.99) (xy 220.98 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1618912-4124-4054-a1ef-68d34528450c")
+	)
+	(wire
+		(pts
 			(xy 142.24 182.88) (xy 142.24 179.07)
 		)
 		(stroke
@@ -8330,6 +8647,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 163.83) (xy 220.98 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6dfaada-2c89-4e70-8e1b-aa07c1ba8dd8")
+	)
+	(wire
+		(pts
 			(xy 127 193.04) (xy 125.73 193.04)
 		)
 		(stroke
@@ -8337,6 +8664,16 @@
 			(type default)
 		)
 		(uuid "e6f90748-e512-4daf-915d-f60af7696b3e")
+	)
+	(wire
+		(pts
+			(xy 236.22 163.83) (xy 240.03 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7286121-de61-4e0b-8b81-d18900c3e51d")
 	)
 	(wire
 		(pts
@@ -8480,6 +8817,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 163.83) (xy 200.66 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd069e07-b257-48cd-abcb-efd9f80e5cad")
+	)
+	(wire
+		(pts
 			(xy 106.68 63.5) (xy 109.22 63.5)
 		)
 		(stroke
@@ -8568,6 +8915,16 @@
 		)
 		(uuid "21b52219-6e89-4439-8560-babaa377a31c")
 	)
+	(label "TXD0"
+		(at 220.98 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "25e1ea37-c28c-487b-b96f-40685de778c9")
+	)
 	(label "DISP_RST"
 		(at 340.36 74.93 0)
 		(effects
@@ -8577,6 +8934,16 @@
 			(justify left bottom)
 		)
 		(uuid "30143cf2-c065-4df8-8231-3c952b39b89d")
+	)
+	(label "RXD0"
+		(at 220.98 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3016ec6b-4f36-422d-8b46-c40e00f7ba23")
 	)
 	(label "MOSI"
 		(at 72.39 173.99 0)
@@ -8657,6 +9024,16 @@
 			(justify right bottom)
 		)
 		(uuid "4bd3923a-e208-42cf-a9ce-9bd1624c1a6e")
+	)
+	(label "TXD0"
+		(at 392.43 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ce229f4-613c-4542-95d5-06688d854a01")
 	)
 	(label "ESP_USB_D+"
 		(at 109.22 63.5 0)
@@ -8808,6 +9185,16 @@
 		)
 		(uuid "80bf347c-088c-41d3-86e4-64aac5e66942")
 	)
+	(label "PREVGH"
+		(at 240.03 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8257573d-6865-48c2-9292-1192bda96de0")
+	)
 	(label "BUTTON_DOWN"
 		(at 228.6 128.27 0)
 		(effects
@@ -8877,6 +9264,16 @@
 			(justify left bottom)
 		)
 		(uuid "9e4ad006-8fbf-4485-9018-5efc33c9f787")
+	)
+	(label "PREVGL"
+		(at 240.03 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f0d0374-44da-41fd-a0fb-081756dd7a26")
 	)
 	(label "ESP32_RESET"
 		(at 340.36 46.99 0)
@@ -9088,6 +9485,16 @@
 		)
 		(uuid "f426dd51-f7f7-41a4-af76-162ad1470975")
 	)
+	(label "RXD0"
+		(at 392.43 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f800ec49-e270-4e61-8934-2c37f8fdc19b")
+	)
 	(label "ESP32_BOOT"
 		(at 340.36 52.07 0)
 		(effects
@@ -9258,6 +9665,83 @@
 			(project "ereader"
 				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 196.85 173.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0601925c-eb9f-4af5-bcfb-a9ce1b9bd9d2")
+		(property "Reference" "TP3"
+			(at 193.548 168.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 193.548 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 196.85 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 196.85 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d6feb44-ff99-4264-9f99-2548e2e041cc")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -11381,7 +11865,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 397.51 40.64 0)
+		(at 400.05 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11391,7 +11875,7 @@
 		(dnp no)
 		(uuid "1b2a79dc-e00a-4269-8bab-040387e21142")
 		(property "Reference" "#PWR061"
-			(at 397.51 46.99 0)
+			(at 400.05 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11402,7 +11886,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 397.51 44.704 0)
+			(at 400.05 44.704 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11412,7 +11896,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 397.51 40.64 0)
+			(at 400.05 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11423,7 +11907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 397.51 40.64 0)
+			(at 400.05 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11434,7 +11918,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 397.51 40.64 0)
+			(at 400.05 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13267,6 +13751,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 217.17 163.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "424d5f6f-d4ba-48c6-9bdd-e7eabb2b7355")
+		(property "Reference" "TP6"
+			(at 213.868 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 213.868 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 217.17 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 217.17 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb89d28d-ef8e-43f2-ad8c-ae4cae9eff2c")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 199.39 33.02 0)
 		(unit 1)
@@ -14576,6 +15137,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 196.85 153.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f6acc5b-ff4b-4abd-932c-836499916197")
+		(property "Reference" "TP1"
+			(at 193.548 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 193.548 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 196.85 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 196.85 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fbef5387-a855-411a-98b0-121b3ef06457")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:MBR0530")
 		(at 142.24 199.39 270)
 		(unit 1)
@@ -14775,6 +15413,83 @@
 			(project "ereader"
 				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
 					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 196.85 184.15 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7536e0f0-d6dc-48fa-b991-4b446cc7dd52")
+		(property "Reference" "TP4"
+			(at 193.548 179.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 193.548 181.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 196.85 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 196.85 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a30dad0-5639-4a7f-a297-76b73be00c27")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -16214,6 +16929,161 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 217.17 173.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89c68f83-44c6-4adb-9e33-6e75f3b451f2")
+		(property "Reference" "TP7"
+			(at 213.868 168.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 213.868 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 217.17 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 217.17 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8302df21-23bc-49f5-bb9f-57e1d930f5fe")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 200.66 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a3482bf-8e33-4109-95ab-10864e1a3b6a")
+		(property "Reference" "#PWR065"
+			(at 200.66 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBAT"
+			(at 200.66 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 200.66 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5eac5f03-96d4-4168-b67a-c7560f9e365d")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L")
 		(at 130.81 182.88 90)
 		(unit 1)
@@ -17271,6 +18141,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 236.22 153.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a55ddf8d-5d0a-4bd1-83fb-59ca904c22b4")
+		(property "Reference" "TP8"
+			(at 232.918 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 232.918 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 236.22 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 236.22 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab9e1fc2-08ca-4a38-bb92-905831154fd4")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 210.82 50.8 0)
 		(unit 1)
@@ -17623,6 +18570,83 @@
 			(project "ereader"
 				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 217.17 153.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b22107bb-c66a-4e23-8611-6d6ffcbd09f6")
+		(property "Reference" "TP5"
+			(at 213.868 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 213.868 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 217.17 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 217.17 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b32ac71-a05f-4bcd-997e-91b3a057f64a")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -18280,6 +19304,83 @@
 			(project "ereader"
 				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 196.85 163.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c4ed2e93-fd27-4613-9865-d5e87fdca6c4")
+		(property "Reference" "TP2"
+			(at 193.548 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 193.548 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 196.85 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 196.85 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1da188b2-09c2-49dd-aa5d-ab38644f7b3e")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -19045,6 +20146,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 236.22 163.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7a06538-0d03-4691-b4d8-3017bb9ef841")
+		(property "Reference" "TP9"
+			(at 232.918 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 232.918 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 236.22 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 236.22 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a1c2bf9-5365-4c1f-b630-f3ec82dd0ea3")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 292.1 120.65 0)
 		(unit 1)
@@ -19298,6 +20476,83 @@
 			(project "ereader"
 				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
 					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 200.66 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e152d86f-7991-4d75-a09c-2612d42f0608")
+		(property "Reference" "#PWR064"
+			(at 200.66 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS_SRC"
+			(at 200.66 157.734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 200.66 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c72aae4-86e3-443e-bd14-c0c0e85262f0")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -19616,6 +20871,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 220.98 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e8f2bbb7-9815-45cf-8622-ea392ed4e5ed")
+		(property "Reference" "#PWR067"
+			(at 220.98 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 220.98 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 220.98 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "951bcaf8-d087-4a0f-b53d-3fd8f5a204b9")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 148.59 116.84 0)
 		(unit 1)
@@ -19694,6 +21027,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 200.66 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f24ac93e-5944-45d5-986c-a37e57e0145d")
+		(property "Reference" "#PWR063"
+			(at 200.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 200.66 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 200.66 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3e7e9b8-794b-433c-ad87-77d5e0d6482c")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 67.31 158.75 0)
 		(unit 1)
@@ -19766,6 +21176,84 @@
 			(project "ereader"
 				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
 					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 181.61 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5788658-ada6-438e-9b0d-f76bfd76daa2")
+		(property "Reference" "#PWR066"
+			(at 200.66 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.66 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 200.66 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c91d2033-0954-4561-a922-0a90bbdfd4e3")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
