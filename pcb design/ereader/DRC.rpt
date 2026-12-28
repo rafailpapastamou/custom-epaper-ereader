@@ -1,0 +1,340 @@
+** Drc report for ereader.kicad_pcb **
+** Created on 2026-12-28T01:10:06 **
+** Report includes: Errors, Warnings **
+
+** Found 65 DRC violations **
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.0500 mm)
+    Local override; error
+    @(60.9300 mm, 147.4050 mm): Pad A12 [GND] of J2 on F.Cu
+    @(60.4300 mm, 146.3800 mm): Track [VBUS] on F.Cu, length 2.9500 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1809 mm)
+    Local override; error
+    @(105.6750 mm, 123.0750 mm): Track [VSYS_SRC] on F.Cu, length 5.0558 mm
+    @(107.5750 mm, 123.0750 mm): Pad 2 [GND] of C9 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1125 mm)
+    Local override; error
+    @(120.3125 mm, 122.9903 mm): Track [VSYS_SRC] on F.Cu, length 4.0597 mm
+    @(119.5000 mm, 125.0000 mm): Via [/CHG] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1000 mm)
+    Local override; error
+    @(53.0000 mm, 96.0000 mm): Track [/BUTTON_MENU] on F.Cu, length 27.0000 mm
+    @(51.0000 mm, 79.6000 mm): Track [+3V3] on F.Cu, length 1.9799 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(86.4500 mm, 111.3750 mm): Pad 1 [GND] of C18 on F.Cu
+    @(87.5000 mm, 110.5000 mm): Track [Net-(D3-A)] on F.Cu, length 8.4500 mm
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1462 mm)
+    Rule: board setup constraints hole; error
+    @(55.9600 mm, 149.0000 mm): Track [VBUS] on F.Cu, length 1.0324 mm
+    @(54.7900 mm, 148.8500 mm): NPTH pad of J2
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1250 mm)
+    Local override; error
+    @(115.1250 mm, 126.1875 mm): Pad 14 [unconnected-(U1-TMR-Pad14)] of U1 on F.Cu
+    @(115.1250 mm, 125.6875 mm): Track [VBUS] on F.Cu, length 3.8125 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.0500 mm)
+    Local override; error
+    @(60.7750 mm, 143.4374 mm): Track [VBUS] on F.Cu, length 2.4753 mm
+    @(60.0000 mm, 145.5000 mm): Pad 1 [Net-(J2-CC2)] of R1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.0933 mm)
+    Local override; error
+    @(60.0000 mm, 143.8500 mm): Pad 2 [GND] of R1 on F.Cu
+    @(60.7750 mm, 139.2750 mm): Track [VBUS] on F.Cu, length 4.1624 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.0539 mm)
+    Local override; error
+    @(60.7750 mm, 145.9126 mm): Track [VBUS] on F.Cu, length 0.9122 mm
+    @(60.0000 mm, 145.5000 mm): Pad 1 [Net-(J2-CC2)] of R1 on F.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1530 mm)
+    Rule: board setup constraints hole; error
+    @(55.2300 mm, 148.2700 mm): Track [VBUS] on F.Cu, length 0.8650 mm
+    @(54.7900 mm, 148.8500 mm): NPTH pad of J2
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.0515 mm)
+    Local override; error
+    @(60.1300 mm, 147.9624 mm): Track [VBUS] on F.Cu, length 1.4674 mm
+    @(59.4300 mm, 147.4050 mm): Pad B5 [Net-(J2-CC2)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1000 mm)
+    Local override; error
+    @(80.8750 mm, 115.4000 mm): Track [/PREVGH] on F.Cu, length 4.0750 mm
+    @(79.2000 mm, 114.5000 mm): Pad 2 [Net-(D3-A)] of D3 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1375 mm)
+    Local override; error
+    @(119.8125 mm, 124.0000 mm): Track [VSYS_SRC] on F.Cu, length 2.4519 mm
+    @(117.6375 mm, 123.0000 mm): Track [GND] on F.Cu, length 0.5127 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.0512 mm)
+    Local override; error
+    @(117.3125 mm, 125.0000 mm): Pad 9 [/CHG] of U1 on F.Cu
+    @(117.3606 mm, 124.0000 mm): Track [VSYS_SRC] on F.Cu, length 0.7752 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1250 mm)
+    Local override; error
+    @(117.3125 mm, 127.8750 mm): Pad 4 [GND] of U1 on F.Cu
+    @(116.8125 mm, 129.0500 mm): Track [VBAT] on F.Cu, length 1.1750 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1809 mm)
+    Local override; error
+    @(116.8625 mm, 131.0000 mm): Pad 1 [GND] of C3 on F.Cu
+    @(118.7625 mm, 131.0000 mm): Track [VBAT] on F.Cu, length 2.7577 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(63.2500 mm, 113.4000 mm): Track [+3V3] on F.Cu, length 0.8500 mm
+    @(63.2500 mm, 112.9000 mm): Pad 17 [GND] of J4 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1303 mm)
+    Local override; error
+    @(109.0000 mm, 55.0000 mm): Track [+3V3] on F.Cu, length 2.4749 mm
+    @(109.6500 mm, 52.3750 mm): Pad 5 [/SCK] of J3 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(63.2500 mm, 114.4000 mm): Pad 14 [/MOSI] of J4 on F.Cu
+    @(62.7500 mm, 113.9000 mm): Track [+3V3] on F.Cu, length 1.0607 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(46.0000 mm, 41.0000 mm): Rectangle on Edge.Cuts
+    @(116.4500 mm, 41.5750 mm): Pad 10 [<no net>] of J3 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(120.0000 mm, 128.9500 mm): Pad 1 [GND] of C2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(54.4300 mm, 147.4050 mm): Pad A1 [GND] of J2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(54.4300 mm, 147.4050 mm): Pad B12 [GND] of J2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(112.5000 mm, 59.5000 mm): Pad 2 [GND] of C11 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(116.8125 mm, 121.0000 mm): Pad 1 [GND] of C1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(62.1000 mm, 49.0000 mm): Pad 2 [GND] of C26 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(70.7750 mm, 109.5000 mm): Pad 1 [GND] of C21 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(117.6375 mm, 123.0000 mm): Pad 2 [GND] of R5 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(60.0000 mm, 143.8500 mm): Pad 2 [GND] of R1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(117.3125 mm, 127.8750 mm): Pad 4 [GND] of U1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(118.0000 mm, 127.1875 mm): Pad 5 [GND] of U1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(116.0125 mm, 126.9875 mm): PTH pad 17 [GND] of U1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(117.1125 mm, 126.9875 mm): PTH pad 17 [GND] of U1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(116.0125 mm, 125.8875 mm): PTH pad 17 [GND] of U1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(117.1125 mm, 125.8875 mm): PTH pad 17 [GND] of U1
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(122.0000 mm, 128.8861 mm): Track [VBAT] on F.Cu, length 0.8861 mm
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(46.0000 mm, 41.0000 mm): Rectangle on Edge.Cuts
+    @(50.0877 mm, 41.0000 mm): Rectangle on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(46.0000 mm, 41.0000 mm): Rectangle on Edge.Cuts
+    @(100.0000 mm, 41.0000 mm): Rectangle on F.Silkscreen
+[lib_footprint_mismatch]: Footprint 'Hirose_FH12-24S-0.5SH_1x24-1MP_P0.50mm_Horizontal' does not match copy in library 'Connector_FFC-FPC'
+    Local override; warning
+    @(61.4000 mm, 115.1500 mm): Footprint J4
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(54.0000 mm, 64.0000 mm): PCB text 'RST' on F.Silkscreen
+    @(52.9700 mm, 63.5400 mm): Segment of SW6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(54.0000 mm, 64.0000 mm): PCB text 'RST' on F.Silkscreen
+    @(57.0300 mm, 63.5400 mm): Segment of SW6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(50.0877 mm, 41.0000 mm): Rectangle on F.Silkscreen
+    @(67.0500 mm, 41.1000 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(50.0877 mm, 41.0000 mm): Rectangle on F.Silkscreen
+    @(85.4500 mm, 41.1000 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(50.0877 mm, 41.0000 mm): Rectangle on F.Silkscreen
+    @(67.0500 mm, 41.1000 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(91.0000 mm, 62.0000 mm): PCB text 'ΒΟΟT' on F.Silkscreen
+    @(89.1500 mm, 62.4600 mm): Segment of SW7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(52.9800 mm, 153.4500 mm): Segment of J2 on F.Silkscreen
+    @(47.0000 mm, 137.5000 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(62.3800 mm, 153.4500 mm): Segment of J2 on F.Silkscreen
+    @(47.0000 mm, 137.5000 mm): Rectangle on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(111.7750 mm, 60.3200 mm): Reference field of C27
+    @(110.9500 mm, 59.5000 mm): Pad 1 [+3V3] of C11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(111.7750 mm, 60.3200 mm): Reference field of C27
+    @(112.5000 mm, 59.5000 mm): Pad 2 [GND] of C11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(100.0000 mm, 41.0000 mm): Rectangle on F.Silkscreen
+    @(116.4500 mm, 41.5750 mm): Pad 10 [<no net>] of J3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(53.3750 mm, 58.0000 mm): Reference field of C24
+    @(55.1000 mm, 58.0000 mm): Pad 2 [GND] of C24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(53.3250 mm, 54.0000 mm): Reference field of R14
+    @(55.0000 mm, 54.0000 mm): Pad 1 [+3V3] of R14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(50.0877 mm, 41.0000 mm): Rectangle on F.Silkscreen
+    @(93.3600 mm, 64.0000 mm): Pad 1 [GND] of SW7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(57.6800 mm, 145.0800 mm): Reference field of J2
+    @(57.5500 mm, 145.0000 mm): Pad 2 [GND] of U3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(57.6800 mm, 145.0800 mm): Reference field of J2
+    @(58.5000 mm, 145.0000 mm): Pad 3 [/USB_D+] of U3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(47.0000 mm, 137.5000 mm): Rectangle on F.Silkscreen
+    @(48.0000 mm, 153.0000 mm): NPTH pad of H3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(57.6800 mm, 145.0800 mm): Reference field of J2
+    @(56.6000 mm, 145.0000 mm): Pad 1 [/USB_D-] of U3 on F.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(81.1500 mm, 139.9600 mm): Segment of SW2 on B.Silkscreen
+    @(84.0000 mm, 140.0000 mm): PCB text 'UP' on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(46.5000 mm, 47.0000 mm): Rectangle on B.Silkscreen
+    @(91.5397 mm, 137.9908 mm): Polygon of G*** on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(93.4864 mm, 137.9908 mm): Polygon of G*** on B.Silkscreen
+    @(46.5000 mm, 47.0000 mm): Rectangle on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(96.1206 mm, 137.9912 mm): Polygon of G*** on B.Silkscreen
+    @(46.5000 mm, 47.0000 mm): Rectangle on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(46.5000 mm, 47.0000 mm): Rectangle on B.Silkscreen
+    @(96.7695 mm, 137.9912 mm): Polygon of G*** on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(46.5000 mm, 47.0000 mm): Rectangle on B.Silkscreen
+    @(94.0858 mm, 137.9413 mm): Polygon of G*** on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(46.5000 mm, 47.0000 mm): Rectangle on B.Silkscreen
+    @(90.8367 mm, 137.9912 mm): Polygon of G*** on B.Silkscreen
+
+** Found 16 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(57.5500 mm, 145.0000 mm): Track [GND] on F.Cu, length 0.3531 mm
+    @(60.0000 mm, 143.8500 mm): Pad 2 [GND] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.9300 mm, 147.4050 mm): Pad B1 [GND] of J2 on F.Cu
+    @(62.0000 mm, 148.3200 mm): Track [GND] on F.Cu, length 0.1550 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(63.2500 mm, 112.9000 mm): Pad 17 [GND] of J4 on F.Cu
+    @(63.2500 mm, 117.4000 mm): Pad 8 [GND] of J4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(63.2500 mm, 112.9000 mm): Pad 17 [GND] of J4 on F.Cu
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(84.8000 mm, 121.3750 mm): Pad 1 [GND] of R12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.8000 mm, 121.3750 mm): Pad 1 [GND] of R12 on F.Cu
+    @(86.4500 mm, 119.8750 mm): Pad 2 [GND] of R13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(86.4500 mm, 111.3750 mm): Pad 1 [GND] of C18 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(115.1250 mm, 126.6875 mm): Pad 15 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(115.1250 mm, 126.6875 mm): Pad 15 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.8625 mm, 131.0000 mm): Pad 1 [GND] of C3 on F.Cu
+    @(117.6375 mm, 133.0000 mm): Pad 2 [GND] of R3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117.1125 mm, 126.9875 mm): PTH pad 17 [GND] of U1
+    @(118.0000 mm, 127.1875 mm): Pad 5 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117.1125 mm, 126.9875 mm): PTH pad 17 [GND] of U1
+    @(117.3125 mm, 127.8750 mm): Pad 4 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.0000 mm, 125.6875 mm): Pad 8 [GND] of U1 on F.Cu
+    @(117.1125 mm, 125.8875 mm): PTH pad 17 [GND] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.0000 mm, 129.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(116.8625 mm, 131.0000 mm): Pad 1 [GND] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(46.0000 mm, 41.0000 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

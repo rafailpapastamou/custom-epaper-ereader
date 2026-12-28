@@ -3449,6 +3449,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:USBLC6-2SC6"
 			(pin_names
 				(hide yes)
@@ -5104,7 +5203,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:BSS138"
+		(symbol "Transistor_FET:AO3400A"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -5125,7 +5224,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "BSS138"
+			(property "Value" "AO3400A"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5149,7 +5248,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
 				(at 5.08 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5161,7 +5260,7 @@
 					(justify left)
 				)
 			)
-			(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5194,7 +5293,7 @@
 					)
 				)
 			)
-			(symbol "BSS138_0_1"
+			(symbol "AO3400A_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -5361,7 +5460,7 @@
 					)
 				)
 			)
-			(symbol "BSS138_1_1"
+			(symbol "AO3400A_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -5977,6 +6076,18 @@
 		(uuid "4f0a7a55-d83d-49c5-9155-7bf9971c3481")
 	)
 	(rectangle
+		(start 324.866 110.49)
+		(end 352.044 139.446)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "592339d8-6fef-4d86-bdb4-f734e5a071b4")
+	)
+	(rectangle
 		(start 13.97 13.97)
 		(end 82.55 76.708)
 		(stroke
@@ -6253,6 +6364,16 @@
 		)
 		(uuid "c1477690-9e5b-4305-8941-1c8994c95d2c")
 	)
+	(text "Mounting Holes"
+		(exclude_from_sim no)
+		(at 337.82 113.03 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+		)
+		(uuid "c799fbfd-ca09-4d63-8751-8f27b80b837f")
+	)
 	(text "Battery Charger"
 		(exclude_from_sim no)
 		(at 139.192 17.018 0)
@@ -6288,12 +6409,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "02309f9d-8082-4abc-9ab5-149cca0080ca")
-	)
-	(junction
-		(at 125.73 182.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "065a7366-3e89-437c-81f7-1ae6b0cdbb46")
 	)
 	(junction
 		(at 53.34 199.39)
@@ -6362,6 +6477,12 @@
 		(uuid "42ed0f92-444f-4f2e-a517-eb1706c23772")
 	)
 	(junction
+		(at 243.84 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "45909b1a-8a60-48ae-8ed1-efb076c5e840")
+	)
+	(junction
 		(at 191.77 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6410,6 +6531,12 @@
 		(uuid "80f8d6c8-7f4c-4ac9-aab7-997244d9b0f8")
 	)
 	(junction
+		(at 125.73 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b7e55f2-c435-4b6d-b657-20fdbef64828")
+	)
+	(junction
 		(at 302.26 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6420,12 +6547,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "92d50e30-c4d8-4078-8206-ee7f86ae41f2")
-	)
-	(junction
-		(at 133.35 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a0328823-537b-4bf9-9d2e-ef0c4bd0321c")
 	)
 	(junction
 		(at 142.24 193.04)
@@ -6617,6 +6738,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 46.99) (xy 243.84 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0246f6b3-941e-4d29-ad66-4cd6bfc14692")
+	)
+	(wire
+		(pts
 			(xy 78.74 97.79) (xy 74.93 97.79)
 		)
 		(stroke
@@ -6684,16 +6815,6 @@
 			(type default)
 		)
 		(uuid "0ede2a84-c660-4b1e-8401-67c25b99ff94")
-	)
-	(wire
-		(pts
-			(xy 125.73 175.26) (xy 125.73 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0fe05ca2-fa40-47fb-b4f7-66f8b8cca854")
 	)
 	(wire
 		(pts
@@ -6957,6 +7078,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 46.99) (xy 246.38 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2395ec38-8da7-4a8a-b349-ca38dba127aa")
+	)
+	(wire
+		(pts
 			(xy 387.35 59.69) (xy 392.43 59.69)
 		)
 		(stroke
@@ -7084,16 +7215,6 @@
 			(type default)
 		)
 		(uuid "30000582-a6ee-42b8-bbce-8be5a645413a")
-	)
-	(wire
-		(pts
-			(xy 125.73 182.88) (xy 125.73 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31361e5c-f86f-4e50-ae09-68b291cb1cd6")
 	)
 	(wire
 		(pts
@@ -7417,7 +7538,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 40.64) (xy 243.84 43.18)
+			(xy 243.84 40.64) (xy 243.84 46.99)
 		)
 		(stroke
 			(width 0)
@@ -7477,6 +7598,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 182.88) (xy 125.73 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5651dbaf-3c72-4784-b850-ec8f7d563a8e")
+	)
+	(wire
+		(pts
 			(xy 142.24 55.88) (xy 142.24 52.07)
 		)
 		(stroke
@@ -7484,16 +7615,6 @@
 			(type default)
 		)
 		(uuid "566b9373-0331-4b06-ab3d-49bca2968fa9")
-	)
-	(wire
-		(pts
-			(xy 125.73 160.02) (xy 125.73 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56bff8c2-ecbc-4170-b976-827783c65559")
 	)
 	(wire
 		(pts
@@ -7544,6 +7665,16 @@
 			(type default)
 		)
 		(uuid "5cb74cb6-9678-46cd-bd4a-289263876584")
+	)
+	(wire
+		(pts
+			(xy 254 46.99) (xy 255.27 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f68867d-e330-4342-991d-78ca4d310859")
 	)
 	(wire
 		(pts
@@ -7857,6 +7988,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 175.26) (xy 125.73 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "896c68a6-dd62-47c9-9333-661f4bb2734b")
+	)
+	(wire
+		(pts
 			(xy 199.39 22.86) (xy 191.77 22.86)
 		)
 		(stroke
@@ -8007,6 +8148,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 160.02) (xy 125.73 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b2b1b18-da20-4898-9710-d94da290253b")
+	)
+	(wire
+		(pts
 			(xy 387.35 46.99) (xy 392.43 46.99)
 		)
 		(stroke
@@ -8087,6 +8238,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 170.18) (xy 144.78 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a68d5358-b2e7-4c09-93be-3e0d1172fab4")
+	)
+	(wire
+		(pts
 			(xy 271.78 48.26) (xy 265.43 48.26)
 		)
 		(stroke
@@ -8114,16 +8275,6 @@
 			(type default)
 		)
 		(uuid "a8b6472a-c07d-40d1-b0a2-956786d97565")
-	)
-	(wire
-		(pts
-			(xy 132.08 170.18) (xy 133.35 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9019bfb-affa-4834-a9d2-baf1338eb7ee")
 	)
 	(wire
 		(pts
@@ -8274,6 +8425,16 @@
 			(type default)
 		)
 		(uuid "b8814e8a-eaf9-4d39-98c1-af2323dd1fba")
+	)
+	(wire
+		(pts
+			(xy 255.27 46.99) (xy 255.27 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8da4260-eb25-476e-b9b5-61cd8bd07bbf")
 	)
 	(wire
 		(pts
@@ -8524,16 +8685,6 @@
 			(type default)
 		)
 		(uuid "d87732c7-d7a9-4981-a02d-d93d8857e1b7")
-	)
-	(wire
-		(pts
-			(xy 133.35 170.18) (xy 144.78 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db6a8d30-5a68-40be-894b-dff45514b739")
 	)
 	(wire
 		(pts
@@ -9671,6 +9822,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 332.74 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03498d3b-1afc-40d9-a6f0-a54f9e060f5a")
+		(property "Reference" "H1"
+			(at 335.28 116.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 335.28 119.3799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 332.74 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 332.74 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 196.85 173.99 90)
 		(unit 1)
@@ -10006,116 +10233,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:BSS138")
-		(at 128.27 170.18 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "08b05da3-a13c-4125-9bd6-74eaa6c02b96")
-		(property "Reference" "Q1"
-			(at 121.92 168.9099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BSS138"
-			(at 121.92 171.4499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 123.19 168.275 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 123.19 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
-			(at 128.27 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C52895"
-			(at 128.27 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "jlcpcb" "https://jlcpcb.com/partdetail/Onsemi-BSS138/C52895"
-			(at 128.27 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "51ca01ca-3607-4136-820e-c4c62ac13fd4")
-		)
-		(pin "2"
-			(uuid "760f7113-d474-4406-ac3a-ef4916a2880a")
-		)
-		(pin "1"
-			(uuid "c3d4fecc-f2eb-4b7c-b5ce-bc89abe66e61")
-		)
-		(instances
-			(project "ereader"
-				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 20.32 182.88 0)
 		(unit 1)
@@ -10345,6 +10462,183 @@
 			(project "ereader"
 				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 250.19 46.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0fe1f7d0-ad52-4a80-838c-342af77d5ff5")
+		(property "Reference" "C27"
+			(at 250.19 50.546 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 250.19 53.086 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 246.38 47.9552 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 250.19 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 250.19 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcpcb" "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663"
+			(at 250.19 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "88fd3ad8-fb2c-4191-9937-07950bc1f121")
+		)
+		(pin "1"
+			(uuid "37f4f59a-2b1f-4928-bf2a-7aaccf4c5d92")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 332.74 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10c52ea6-d3e1-490c-a7b7-4219c3efbf83")
+		(property "Reference" "H2"
+			(at 335.28 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 335.28 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 332.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 332.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -12766,7 +13060,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 243.84 43.18 0)
+		(at 243.84 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12777,7 +13071,7 @@
 		(fields_autoplaced yes)
 		(uuid "2d851571-2f92-47c9-87ab-61ec91388f7c")
 		(property "Reference" "#PWR043"
-			(at 243.84 49.53 0)
+			(at 243.84 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12788,7 +13082,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 243.84 48.26 0)
+			(at 243.84 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12798,7 +13092,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 243.84 43.18 0)
+			(at 243.84 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12809,7 +13103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 43.18 0)
+			(at 243.84 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12820,7 +13114,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 243.84 43.18 0)
+			(at 243.84 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14567,6 +14861,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 128.27 170.18 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56e94563-3844-49df-b62f-f86f9d54f1e2")
+		(property "Reference" "Q1"
+			(at 121.92 168.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 121.92 171.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 123.19 168.275 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+			(at 123.19 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+			(at 128.27 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "df3705fc-236c-4d2a-a84a-df17c86513f7")
+		)
+		(pin "2"
+			(uuid "0a2033d9-2259-4ab8-bc16-8a96534cdfad")
+		)
+		(pin "1"
+			(uuid "0c2a1bcf-5973-4161-a894-afd915ee10b3")
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VBUS")
 		(at 207.01 39.37 0)
 		(unit 1)
@@ -14897,6 +15279,82 @@
 			(project "ereader"
 				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
 					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 332.74 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5fad162f-a356-4a16-acdb-69e9f9a691c3")
+		(property "Reference" "H4"
+			(at 335.28 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 335.28 134.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 332.74 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 332.74 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -15591,6 +16049,82 @@
 			(project "ereader"
 				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
 					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 332.74 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "78f71ffe-ec30-4aa4-a6a9-776c1b8568f5")
+		(property "Reference" "H3"
+			(at 335.28 126.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 335.28 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 332.74 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 332.74 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "ereader"
+				(path "/1cea654d-362c-4d15-bc24-31b8e0dd7cdf"
+					(reference "H3")
 					(unit 1)
 				)
 			)
