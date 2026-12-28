@@ -17,6 +17,8 @@ Features:
 
 ### phase 1 - testing everything on a breadboard and programming the firmware
 
+![breadboard](https://github.com/rafailpapastamou/custom-epaper-ereader/blob/main/pics/breadboard.jpg)
+
 ### item list:
 
 - ESP32-S3 Microcontroller, 2.4GHz Wi-Fi Development Board, 240MHz Dual Core Processor, ESP32-S3-WROOM Module, 32MB Flash and 16MB PSRAM
