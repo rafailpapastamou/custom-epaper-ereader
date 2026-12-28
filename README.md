@@ -2,6 +2,8 @@
 
 designing a custom ereader based on a ESP32-S3 microcontroller
 
+![pcb design](https://github.com/rafailpapastamou/custom-epaper-ereader/blob/main/pics/pcb.png)
+
 ## Info and Features
 
 Info:
